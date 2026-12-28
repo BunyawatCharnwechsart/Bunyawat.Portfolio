@@ -22,7 +22,7 @@ const projects: Project[] = [
     tags: ["Vue", "TypeScript", "Express", "Cloudflare D1", "SQL"],
   },
   {
-    title: "Nutri Journey (กำลังพัฒนา)",
+    title: "Nutri Journey",
     url: "https://github.com/BunyawatCharnwechsart/Nutri-Journey",
     addLine: "https://lin.ee/6rm9OFF",
     desc:"Nutri Journey เป็นเว็บแอปพลิเคชั่นสำหรับการทำ IF ที่สามารถบันทึกการทำ IF ได้และแสดงผลการทำ IF เช่น สถิติการทำ IF รวมถึงมีระบบการแจ้งเตือนการ Line ",
